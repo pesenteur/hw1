@@ -1,0 +1,56 @@
+[
+  {
+    "path": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_984.jpg",
+    "true_label": 2,
+    "pred_label": 7,
+    "confidence": 0.9017532467842102,
+    "true_name": "HerbaceousVegetation",
+    "pred_name": "Residential",
+    "pair_count": 74
+  },
+  {
+    "path": "EuroSAT_RGB/Highway/Highway_786.jpg",
+    "true_label": 3,
+    "pred_label": 8,
+    "confidence": 0.9880770444869995,
+    "true_name": "Highway",
+    "pred_name": "River",
+    "pair_count": 57
+  },
+  {
+    "path": "EuroSAT_RGB/Forest/Forest_599.jpg",
+    "true_label": 1,
+    "pred_label": 9,
+    "confidence": 0.9102789163589478,
+    "true_name": "Forest",
+    "pred_name": "SeaLake",
+    "pair_count": 57
+  },
+  {
+    "path": "EuroSAT_RGB/River/River_2325.jpg",
+    "true_label": 8,
+    "pred_label": 3,
+    "confidence": 0.9782920479774475,
+    "true_name": "River",
+    "pred_name": "Highway",
+    "pair_count": 55
+  },
+  {
+    "path": "EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_2344.jpg",
+    "true_label": 2,
+    "pred_label": 6,
+    "confidence": 0.6887596845626831,
+    "true_name": "HerbaceousVegetation",
+    "pred_name": "PermanentCrop",
+    "pair_count": 55
+  },
+  {
+    "path": "EuroSAT_RGB/PermanentCrop/PermanentCrop_1359.jpg",
+    "true_label": 6,
+    "pred_label": 2,
+    "confidence": 0.9193954467773438,
+    "true_name": "PermanentCrop",
+    "pred_name": "HerbaceousVegetation",
+    "pair_count": 48
+  }
+]

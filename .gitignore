@@ -1,0 +1,36 @@
+# dataset
+EuroSAT_RGB/
+
+# local environments and caches
+.conda/
+.cache/
+.matplotlib/
+__pycache__/
+*.pyc
+.DS_Store
+
+# intermediate runs
+artifacts/
+figures/
+sanity_artifacts/
+sanity_artifacts2/
+sanity_regularized/
+tune_32_relu_512_256/
+tune_32_relu_512_256_lr5e4/
+tune_32_relu_768_256/
+tune_32_relu_768_256_momentum_dropout_aug/
+tune_48_relu_512_256/
+
+# large checkpoints
+*.npz
+
+# keep final report assets from the best run
+!tune_32_relu_768_256_momentum_dropout_aug_v2/
+!tune_32_relu_768_256_momentum_dropout_aug_v2/figures/
+!tune_32_relu_768_256_momentum_dropout_aug_v2/figures/*.png
+!tune_32_relu_768_256_momentum_dropout_aug_v2/error_analysis/
+!tune_32_relu_768_256_momentum_dropout_aug_v2/error_analysis/*.png
+!tune_32_relu_768_256_momentum_dropout_aug_v2/error_analysis/*.json
+!tune_32_relu_768_256_momentum_dropout_aug_v2/error_analysis/*.md
+!tune_32_relu_768_256_momentum_dropout_aug_v2/*.md
+
