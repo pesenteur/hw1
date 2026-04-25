@@ -152,9 +152,11 @@ python -m hw1_mlp.error_analysis \
 
 最佳模型权重请从 Google Drive 下载：
 
-- `best_model.npz`：`在这里替换成你的 Google Drive 分享链接`
+- `best_model.npz`：[Google Drive 下载链接](https://drive.google.com/file/d/1DMqDlCR3KQcSgbSU6x1aFme9LwPL4xo4/view?usp=sharing)
 
-建议你在提交前将这里替换为真实可访问链接，并确认共享权限设置为“知道链接的任何人可查看”。
+GitHub 仓库地址：
+
+- [https://github.com/pesenteur/hw1.git](https://github.com/pesenteur/hw1.git)
 
 ## 报告与提交说明
 

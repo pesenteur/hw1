@@ -2,6 +2,9 @@
 
 ## 从零开始构建三层神经网络分类器实现 EuroSAT 地表覆盖分类
 
+仓库链接：<https://github.com/pesenteur/hw1.git>  
+模型权重下载链接：<https://drive.google.com/file/d/1DMqDlCR3KQcSgbSU6x1aFme9LwPL4xo4/view?usp=sharing>
+
 ### 1. 实验目的
 
 本次实验的目标是从零开始实现一个三层多层感知机（MLP）分类器，并将其应用于 EuroSAT 遥感图像数据集的地表覆盖分类任务。实验要求不使用 PyTorch、TensorFlow、JAX 等带自动微分功能的深度学习框架，而是仅使用 `NumPy` 完成前向传播、反向传播、参数更新以及训练过程中的各项计算。通过本次实验，一方面可以加深对神经网络基本原理、梯度传播机制和优化过程的理解，另一方面也能够观察 MLP 在遥感图像分类任务上的表现及其局限性。
